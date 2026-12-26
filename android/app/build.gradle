@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.harbor.vpn'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'app.harbor.vpn'
+        minSdk 28
+        targetSdk 36
+        versionCode 13
+        versionName '1.8.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+tasks.register('buildGateway', Exec) {
+    workingDir rootProject.projectDir.parentFile
+    commandLine './scripts/native.sh', 'android'
+}
+preBuild.dependsOn buildGateway
+
+dependencies {
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    implementation 'com.google.zxing:core:3.5.3'
+}
+
+
+// Distribute notices for the embedded offline rules along with the APK.
+def noticesDir = layout.buildDirectory.dir("generated/notices")
+def copyNotices = tasks.register('copyNotices', Sync) {
+    from(rootProject.file('../THIRD_PARTY_NOTICES.txt'))
+    into(noticesDir)
+}
+android.sourceSets.main.assets.srcDir(noticesDir)
+preBuild.dependsOn(copyNotices)

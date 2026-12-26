@@ -1,0 +1,15 @@
+# Harbor 规则示例。在 Mihomo 中使用时，请将 Harbor 改为自己的代理组名。
+rule-providers:
+  ads:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list
+    interval: 86400
+
+rules:
+  - RULE-SET,ads,REJECT
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,Harbor

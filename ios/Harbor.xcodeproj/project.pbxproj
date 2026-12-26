@@ -1,0 +1,570 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23D435918B232DEFE0AE9805 /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = E52C32CFB93E4A65401DEF4B /* libresolv.tbd */; };
+		2D35404021255F5B4F6B5F13 /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = E52C32CFB93E4A65401DEF4B /* libresolv.tbd */; };
+		2FF6985436CFADC044C67B54 /* ProxyPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C699A897115BD1B5749724DD /* ProxyPolicy.swift */; };
+		3009ECDDE220CB495B522AF6 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC61C00204C0D2E09D3A4452 /* Profile.swift */; };
+		30403B5F5D93B2F0C0041C53 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91F6A9810B4B5270F5CDA40B /* SystemConfiguration.framework */; };
+		34A9334C740A9381376F7BE7 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 93F46EA94F81D500A44F96EE /* Security.framework */; };
+		37497DB5A0F3B073F91BFEFC /* DeviceCountBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DEC97DB10E9C8CD9FC44CE /* DeviceCountBadge.swift */; };
+		5FFF1010F1B629841F0FBB87 /* VPNClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6A245AB27BA66C120294220 /* VPNClient.swift */; };
+		61120A133BA0FDB0A825DAAC /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91F6A9810B4B5270F5CDA40B /* SystemConfiguration.framework */; };
+		656FFFF31FBA34B972A2A82B /* HarborTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 116B78B458D35BE415555371 /* HarborTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		785A94560CF0492AD358755B /* Scanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6592220727200C31B70E6CD8 /* Scanner.swift */; };
+		79B8DA002755227FF9822447 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C12C2D95A2CDB11981A32EAD /* NetworkExtension.framework */; };
+		84EB5887E04D645D6F7B9DC1 /* coast.png in Resources */ = {isa = PBXBuildFile; fileRef = 47378B20861B6C979E7DB7A0 /* coast.png */; };
+		8D6A543AE307CC77C3848E73 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC61C00204C0D2E09D3A4452 /* Profile.swift */; };
+		90B7394BCC9CC278F89854C0 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23324CF13407BB1C2727CCB6 /* Settings.swift */; };
+		979CFCBD09AB614378CB6B12 /* HarborApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F9AAE05882F9789CEA451C /* HarborApp.swift */; };
+		97F200CA55C552EA0BC1CEBA /* RuleStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 358B50DF5F2384285AA32300 /* RuleStorage.swift */; };
+		A121F03CF2ED618BA52BA57A /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9D92D2177B0917774C1938 /* Engine.swift */; };
+		B43AD8054B3F31BBB5625867 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77064E9C3EC93AF8F7339043 /* PacketTunnelProvider.swift */; };
+		E8522D6499D882A6E1F301FB /* RuleStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 358B50DF5F2384285AA32300 /* RuleStorage.swift */; };
+		F0D458E02771A71597B23A93 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C12C2D95A2CDB11981A32EAD /* NetworkExtension.framework */; };
+		F0E0DF0F9F4AA7B71CBF19E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 99DA7063445906ED225ACC58 /* Assets.xcassets */; };
+		F5C3024E349EB7C1E45BDD71 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 93F46EA94F81D500A44F96EE /* Security.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		986139C388EF1EE75866FBA5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1A41677E0D3A3B0DE821E73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4BB6586A3B99BB47E8F2BC57;
+			remoteInfo = HarborTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D1F3B6FA711BD253667B8841 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				656FFFF31FBA34B972A2A82B /* HarborTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		116B78B458D35BE415555371 /* HarborTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HarborTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		23324CF13407BB1C2727CCB6 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		29F9AAE05882F9789CEA451C /* HarborApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HarborApp.swift; sourceTree = "<group>"; };
+		358B50DF5F2384285AA32300 /* RuleStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleStorage.swift; sourceTree = "<group>"; };
+		3C86D764A4D9B1366A38E792 /* Bridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Bridge.h; sourceTree = "<group>"; };
+		47378B20861B6C979E7DB7A0 /* coast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coast.png; sourceTree = "<group>"; };
+		6592220727200C31B70E6CD8 /* Scanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scanner.swift; sourceTree = "<group>"; };
+		77064E9C3EC93AF8F7339043 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		91F6A9810B4B5270F5CDA40B /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		93F46EA94F81D500A44F96EE /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		99DA7063445906ED225ACC58 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A6A245AB27BA66C120294220 /* VPNClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VPNClient.swift; sourceTree = "<group>"; };
+		BC61C00204C0D2E09D3A4452 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		C12C2D95A2CDB11981A32EAD /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		C699A897115BD1B5749724DD /* ProxyPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyPolicy.swift; sourceTree = "<group>"; };
+		D5DEC97DB10E9C8CD9FC44CE /* DeviceCountBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCountBadge.swift; sourceTree = "<group>"; };
+		E52C32CFB93E4A65401DEF4B /* libresolv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libresolv.tbd; path = usr/lib/libresolv.tbd; sourceTree = SDKROOT; };
+		EA9D92D2177B0917774C1938 /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
+		F4A098FA2BAEE5F46EA2760B /* Harbor.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Harbor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13FCE7083D6FA79C35195FE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79B8DA002755227FF9822447 /* NetworkExtension.framework in Frameworks */,
+				23D435918B232DEFE0AE9805 /* libresolv.tbd in Frameworks */,
+				F5C3024E349EB7C1E45BDD71 /* Security.framework in Frameworks */,
+				30403B5F5D93B2F0C0041C53 /* SystemConfiguration.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A91F2700E77313FE6C65C919 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0D458E02771A71597B23A93 /* NetworkExtension.framework in Frameworks */,
+				2D35404021255F5B4F6B5F13 /* libresolv.tbd in Frameworks */,
+				34A9334C740A9381376F7BE7 /* Security.framework in Frameworks */,
+				61120A133BA0FDB0A825DAAC /* SystemConfiguration.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		34A5DDD7981909E57A8AFDB3 /* Tunnel */ = {
+			isa = PBXGroup;
+			children = (
+				77064E9C3EC93AF8F7339043 /* PacketTunnelProvider.swift */,
+			);
+			path = Tunnel;
+			sourceTree = "<group>";
+		};
+		4B6E6FF1AAF0F1E58A96AFE0 = {
+			isa = PBXGroup;
+			children = (
+				BF003DDB7C2B097E650D3CE9 /* Harbor */,
+				80E3FF4B02758F2DD63B6DE9 /* Shared */,
+				34A5DDD7981909E57A8AFDB3 /* Tunnel */,
+				BC42ACF3690CB9F86018E8C0 /* Frameworks */,
+				CC43AAD20CAB978C29A392F1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		80E3FF4B02758F2DD63B6DE9 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BC61C00204C0D2E09D3A4452 /* Profile.swift */,
+				358B50DF5F2384285AA32300 /* RuleStorage.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		BC42ACF3690CB9F86018E8C0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E52C32CFB93E4A65401DEF4B /* libresolv.tbd */,
+				C12C2D95A2CDB11981A32EAD /* NetworkExtension.framework */,
+				93F46EA94F81D500A44F96EE /* Security.framework */,
+				91F6A9810B4B5270F5CDA40B /* SystemConfiguration.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BF003DDB7C2B097E650D3CE9 /* Harbor */ = {
+			isa = PBXGroup;
+			children = (
+				99DA7063445906ED225ACC58 /* Assets.xcassets */,
+				3C86D764A4D9B1366A38E792 /* Bridge.h */,
+				47378B20861B6C979E7DB7A0 /* coast.png */,
+				D5DEC97DB10E9C8CD9FC44CE /* DeviceCountBadge.swift */,
+				EA9D92D2177B0917774C1938 /* Engine.swift */,
+				29F9AAE05882F9789CEA451C /* HarborApp.swift */,
+				C699A897115BD1B5749724DD /* ProxyPolicy.swift */,
+				6592220727200C31B70E6CD8 /* Scanner.swift */,
+				23324CF13407BB1C2727CCB6 /* Settings.swift */,
+				A6A245AB27BA66C120294220 /* VPNClient.swift */,
+			);
+			path = Harbor;
+			sourceTree = "<group>";
+		};
+		CC43AAD20CAB978C29A392F1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4A098FA2BAEE5F46EA2760B /* Harbor.app */,
+				116B78B458D35BE415555371 /* HarborTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2808BCF99DF40CC4C8E70735 /* Harbor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA18A3D193C4C448EF1F0ED9 /* Build configuration list for PBXNativeTarget "Harbor" */;
+			buildPhases = (
+				95C0E0518523BE9E818074B0 /* Sources */,
+				C8A0BF7D5CDC9B3299ABC59F /* Resources */,
+				13FCE7083D6FA79C35195FE5 /* Frameworks */,
+				D1F3B6FA711BD253667B8841 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6C1338ECAB9BCDD2553BCAFA /* PBXTargetDependency */,
+			);
+			name = Harbor;
+			packageProductDependencies = (
+			);
+			productName = Harbor;
+			productReference = F4A098FA2BAEE5F46EA2760B /* Harbor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4BB6586A3B99BB47E8F2BC57 /* HarborTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 542A78D8575EE3E7DFBBA13F /* Build configuration list for PBXNativeTarget "HarborTunnel" */;
+			buildPhases = (
+				5F4F4F6748EFC180B4FEDBA0 /* Build WireGuard core */,
+				048DF9C5AAB2912218310268 /* Sources */,
+				A91F2700E77313FE6C65C919 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HarborTunnel;
+			packageProductDependencies = (
+			);
+			productName = HarborTunnel;
+			productReference = 116B78B458D35BE415555371 /* HarborTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1A41677E0D3A3B0DE821E73 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 228E7885A7681524FA70D6D0 /* Build configuration list for PBXProject "Harbor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4B6E6FF1AAF0F1E58A96AFE0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CC43AAD20CAB978C29A392F1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2808BCF99DF40CC4C8E70735 /* Harbor */,
+				4BB6586A3B99BB47E8F2BC57 /* HarborTunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C8A0BF7D5CDC9B3299ABC59F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0E0DF0F9F4AA7B71CBF19E9 /* Assets.xcassets in Resources */,
+				84EB5887E04D645D6F7B9DC1 /* coast.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5F4F4F6748EFC180B4FEDBA0 /* Build WireGuard core */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build WireGuard core";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"/opt/homebrew/bin:/usr/local/go/bin:/usr/local/bin:$PATH\"\n\"$SRCROOT/../scripts/native.sh\" \"$PLATFORM_NAME\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		048DF9C5AAB2912218310268 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B43AD8054B3F31BBB5625867 /* PacketTunnelProvider.swift in Sources */,
+				8D6A543AE307CC77C3848E73 /* Profile.swift in Sources */,
+				97F200CA55C552EA0BC1CEBA /* RuleStorage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95C0E0518523BE9E818074B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37497DB5A0F3B073F91BFEFC /* DeviceCountBadge.swift in Sources */,
+				A121F03CF2ED618BA52BA57A /* Engine.swift in Sources */,
+				979CFCBD09AB614378CB6B12 /* HarborApp.swift in Sources */,
+				3009ECDDE220CB495B522AF6 /* Profile.swift in Sources */,
+				2FF6985436CFADC044C67B54 /* ProxyPolicy.swift in Sources */,
+				E8522D6499D882A6E1F301FB /* RuleStorage.swift in Sources */,
+				785A94560CF0492AD358755B /* Scanner.swift in Sources */,
+				90B7394BCC9CC278F89854C0 /* Settings.swift in Sources */,
+				5FFF1010F1B629841F0FBB87 /* VPNClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6C1338ECAB9BCDD2553BCAFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4BB6586A3B99BB47E8F2BC57 /* HarborTunnel */;
+			targetProxy = 986139C388EF1EE75866FBA5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1CA79EEAEF846FAD23DD69BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Tunnel.entitlements;
+				INFOPLIST_FILE = TunnelInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Harbor Tunnel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HARBOR_ID).tunnel";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3012FBAAF503F3FC0CBC8735 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 12;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HARBOR_ID = app.harbor.vpn;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Native/$(PLATFORM_NAME)\"";
+				MARKETING_VERSION = 1.8.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "$(inherited) -lharbor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = Harbor/Bridge.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3E3B329C7B496D999047FCE4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 12;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HARBOR_ID = app.harbor.vpn;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Native/$(PLATFORM_NAME)\"";
+				MARKETING_VERSION = 1.8.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = "$(inherited) -lharbor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = Harbor/Bridge.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		677653C3AD255A2133EB3608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Harbor.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Harbor;
+				INFOPLIST_KEY_NSCameraUsageDescription = "扫描另一台 Harbor 上的连接二维码。";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "允许同一 Wi-Fi 或个人热点中的两台设备建立 WireGuard 连接。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HARBOR_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AB644C5421E7300C2585F600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Tunnel.entitlements;
+				INFOPLIST_FILE = TunnelInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Harbor Tunnel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HARBOR_ID).tunnel";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D62A08C885ACC569AA2ADEE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Harbor.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Harbor;
+				INFOPLIST_KEY_NSCameraUsageDescription = "扫描另一台 Harbor 上的连接二维码。";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "允许同一 Wi-Fi 或个人热点中的两台设备建立 WireGuard 连接。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HARBOR_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		228E7885A7681524FA70D6D0 /* Build configuration list for PBXProject "Harbor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3012FBAAF503F3FC0CBC8735 /* Debug */,
+				3E3B329C7B496D999047FCE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		542A78D8575EE3E7DFBBA13F /* Build configuration list for PBXNativeTarget "HarborTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB644C5421E7300C2585F600 /* Debug */,
+				1CA79EEAEF846FAD23DD69BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA18A3D193C4C448EF1F0ED9 /* Build configuration list for PBXNativeTarget "Harbor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D62A08C885ACC569AA2ADEE0 /* Debug */,
+				677653C3AD255A2133EB3608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1A41677E0D3A3B0DE821E73 /* Project object */;
+}

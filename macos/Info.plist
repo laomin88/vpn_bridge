@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIdentifier</key><string>app.harbor.mac</string>
+<key>CFBundleName</key><string>Harbor</string>
+<key>CFBundleExecutable</key><string>Harbor</string>
+<key>CFBundleIconFile</key><string>Harbor</string>
+<key>CFBundleShortVersionString</key><string>1.9.1</string>
+<key>CFBundleVersion</key><string>12</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUsageDescription</key><string>扫描手机上显示的 Harbor 配置二维码。</string>
+<key>NSLocalNetworkUsageDescription</key><string>连接局域网内的 Harbor 服务端，或向你的其他设备提供连接。</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleLocalizations</key><array><string>zh_CN</string></array>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Harbor 配置</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>CFBundleTypeExtensions</key><array><string>conf</string><string>yaml</string><string>yml</string></array>
+</dict></array>
+</dict></plist>

@@ -1,0 +1,13 @@
+.build/
+dist/
+.DS_Store
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+xcuserdata/
+*.xcuserstate
+ios/Native/
+android/app/src/main/jniLibs/
+.local-signing/
